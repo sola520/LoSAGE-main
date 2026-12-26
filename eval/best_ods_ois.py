@@ -26,7 +26,7 @@ def index_select(arr1,index_arr):
 # Directory of results under different datasets and settings
 # ABSOLUTE path: this script must find _ev1.txt no matter the cwd it is launched from
 # (empty glob -> cntR_all stays all-zero -> R_all=NaN -> UnboundLocalError in findBestRPF).
-exp_dir='/mnt/e/SAUGE-main/output/sauge/multicue/9.27/fold2/predict-view/'
+exp_dir='/path/to/your/predict-view/'
 
 # The configuration of results: `[0, 0.1, ..., 1.0]` represents multi-granularity output and `definite` represents definite output
 # model_name=[0,0.5,1.0]
