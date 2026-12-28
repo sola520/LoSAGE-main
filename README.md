@@ -143,8 +143,8 @@ python demo.py --dataset /path/to/BSDS-UAED \
 MATLAB is required (the standard BSDS benchmark toolbox in `eval/toolbox.badacost.public`):
 
 ```matlab
-run('eval/eval_bsds.m')       % definite-output ODS / OIS / AP
-run('eval/eval_mc_muge.m')    % multiple-granularity evaluation (M = 3 / 11)
+run('eval/eval_bsds.m')            % definite-output ODS / OIS / AP
+run('eval/eval_bsds_muge.m')       % multiple-granularity evaluation (M = 3 / 11)
 ```
 
 ---
